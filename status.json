@@ -6,5 +6,7 @@
   "allowed_hwids": [
     ""
   ],
-  "banned_hwids": [BD4F08CD-805997DD-853198D1-A78C0684]
+  "banned_hwids": [
+    "BD4F08CD-805997DD-853198D1-A78C0684"
+  ]
 }
