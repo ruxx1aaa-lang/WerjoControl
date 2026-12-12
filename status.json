@@ -4,7 +4,8 @@
   "download_url": "https://github.com/ruxx1aaa-lang/WerjoControl/releases/download/v1.0.0/werjobaby.exe",
   "shutdown_message": "The program has been discontinued by the developer - contact werjo for more information.",
   "allowed_hwids": [
-    "06CB507F-67B6D2A2-4D347E4E-B1469EEC"
+    "06CB507F-67B6D2A2-4D347E4E-B1469EEC",
+    "BD4F08CD-805997DD-853198D1-A78C0684"
   ],
   "banned_hwids": [
     ""
