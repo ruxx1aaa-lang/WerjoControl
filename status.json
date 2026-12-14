@@ -5,7 +5,8 @@
   "shutdown_message": "The program has been discontinued by the developer - contact werjo for more information.",
   "allowed_hwids": [
     "06CB507F-67B6D2A2-4D347E4E-B1469EEC",
-    "BD4F08CD-805997DD-853198D1-A78C0684"
+    "BD4F08CD-805997DD-853198D1-A78C0684",
+    "2B3401DD-2841D927-A2A9FD1F-5CFF7BCC",
   ],
   "banned_hwids": [
     ""
