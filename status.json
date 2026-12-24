@@ -1,5 +1,5 @@
 {
-  "is_active": true,
+  "is_active": false,
   "latest_version": "2.0.2",
   "download_url": "https://github.com/ruxx1aaa-lang/WerjoControl/releases/download/v2.0.2/werjobaby.exe",
   "shutdown_message": "The program has been discontinued by the developer - contact werjo for more information.",
