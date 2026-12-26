@@ -1,8 +1,8 @@
 {
-  "is_active": true,
+  "is_active": false,
   "latest_version": "2.0.2",
   "download_url": "https://github.com/ruxx1aaa-lang/WerjoControl/releases/download/v2.0.2/werjobaby.exe",
-  "shutdown_message": "An update will be available soon.",
+  "shutdown_message": "Server offline",
   "allowed_hwids": [
     "06CB507F-67B6D2A2-4D347E4E-B1469EEC",
     "BD4F08CD-805997DD-853198D1-A78C0684",
